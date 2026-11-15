@@ -19,6 +19,8 @@ nav:
     url: /technology/
   - label: Case Studies
     url: /case-studies/
+  - label: Blog
+    url: /blog/
   - label: About
     url: /about/
 
@@ -51,7 +53,7 @@ cta:
 # Small pieces of shared wording used across page templates.
 labels:
   learn_more: Learn More
-  read_write_up: Read More
+  read_more: Read More
   linkedin: LinkedIn
   email: Email
   based_in: Based In
@@ -71,6 +73,13 @@ services_page:
     These are prototypes we built to test what AI can safely do in real
     business settings. Each one explains the problem, how the system works,
     and the checks we put in place.
+
+# Wording for the /blog/ listing page.
+blog_page:
+  heading: Blog
+  body: >-
+    Practical articles on data, AI and running a business on numbers you
+    can trust.
 
 # Wording shared by every AI use case write up page.
 use_case_page:

@@ -28,6 +28,8 @@ Edit the YAML files in `src/_data/`:
 
 Adding a service or a use case is just a new entry in the relevant file.
 
+**Blog posts** live in `src/blog/`, one folder per post: `src/blog/<post-name>/index.md` plus an `images/` folder beside it. Copy an existing post's front matter (`title`, `date`, `author`, `summary`) and it appears on `/blog/` automatically.
+
 ## Structure
 
 ```

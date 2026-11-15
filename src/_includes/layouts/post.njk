@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+---
+<section class="hero textured tone-slate">
+  <div class="container narrow">
+    <span class="eyebrow">{{ date | readableDate }} · {{ author }}</span>
+    <h1>{{ title }}</h1>
+    <p>{{ summary }}</p>
+  </div>
+</section>
+
+<section>
+  <article class="container narrow prose">
+    {{ content | safe }}
+  </article>
+</section>
+
+{% include "partials/cta-band.njk" %}

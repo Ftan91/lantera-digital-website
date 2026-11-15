@@ -1,0 +1,29 @@
+---
+layout: layouts/base.njk
+title: Blog
+description: "Articles from Lantera Digital on data, AI and running a business on reliable numbers."
+permalink: /blog/
+---
+<section class="hero textured tone-slate">
+  <div class="container">
+    <h1>{{ site.blog_page.heading }}</h1>
+    <p>{{ site.blog_page.body }}</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="grid">
+      {% for post in collections.posts | reverse %}
+      <div class="card">
+        <span class="eyebrow">{{ post.date | readableDate }}</span>
+        <h3>{{ post.data.title }}</h3>
+        <p>{{ post.data.summary }}</p>
+        <a class="card-link" href="{{ post.url }}">{{ site.labels.read_more }} →</a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include "partials/cta-band.njk" %}

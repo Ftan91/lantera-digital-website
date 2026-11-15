@@ -481,6 +481,31 @@ section.soft { background: var(--color-bg-soft); }
   background: var(--color-text);
 }
 
+/* ---------- Blog post body ---------- */
+/* Styles the HTML that Markdown produces inside an <article class="prose">. */
+.prose { font-size: 1.075rem; line-height: 1.75; }
+.prose h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin: var(--space-lg) 0 var(--space-sm); }
+.prose h3 { margin: var(--space-md) 0 var(--space-xs); }
+.prose p, .prose ul, .prose ol, .prose blockquote { margin: 0 0 1.25rem; }
+.prose ul, .prose ol { padding-left: 1.4rem; }
+.prose li { margin-bottom: 0.4rem; }
+.prose li::marker { color: var(--color-text-muted); }
+.prose img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: var(--space-md) 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+.prose blockquote {
+  padding: var(--space-sm) var(--space-md);
+  border-left: 2px solid var(--color-text);
+  background: var(--color-bg-soft);
+  font-style: italic;
+}
+.prose blockquote p:last-child { margin-bottom: 0; }
+
 /* ---------- CTA band ---------- */
 .cta-band .container > * { max-width: 720px; }
 .cta-band p { font-size: 1.1rem; margin-bottom: var(--space-lg); }
@@ -619,7 +644,8 @@ section.soft { background: var(--color-bg-soft); }
   .site-header .container { column-gap: 0.5rem; }
   .logo-mark img { height: 25px; }
   .site-header .btn-small { padding: 0.45rem 0.75rem; font-size: 0.8rem; }
-  .nav-links { gap: 0.9rem; }
+  /* Let the links wrap to a second line instead of running off screen. */
+  .nav-links { flex-wrap: wrap; gap: 0.35rem 0.9rem; }
 }
 
 /* Very small (320px) phones. */
